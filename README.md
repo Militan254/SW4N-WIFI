@@ -2,6 +2,14 @@ SW4N WIFI — Linux Captive Portal & Payable Hotspot
 
 SW4N WIFI is a self-hosted Linux Wi-Fi hotspot and captive portal billing system built with Python (Flask), hostapd, dnsmasq, and iptables. It enables automated internet access provisioning via M-Pesa STK Push (Safaricom Daraja API), redeemable voucher codes, and multi-device session management.
 
+## Screenshots
+
+### Captive Portal Login & Payment Page
+![Captive Portal](screenshots/WhatsApp Image 2026-12-25 at 2.34.36 PM(2).jpeg)
+![Captive Portal](screenshots/WhatsApp Image 2026-12-25 at 2.34.36 PM(1).jpeg)
+### Admin Dashboard & M-Pesa Configuration
+![Admin Dashboard](screenshots/Screenshot From 2026-12-25 14-32-47.png)
+
 Features
 
 • Automated Captive Portal: Intercepts unauthenticated client traffic using iptables NAT/firewall rules and redirects connected users to a clean payment & login page.
